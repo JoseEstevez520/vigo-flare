@@ -33,7 +33,7 @@ Todo lo demás es Marcellus.
 - **Escribir en gallego, español, portugués e inglés**, entre otros idiomas con letras latinas.
 
 <p align="center">
-  <img src="images/poster.png" alt="Un cartel de las islas Cíes con Vigo Flare" width="60%">
+  <img src="images/poster.png" alt="Un cartel con las palabras mar, vento, pedra y lenda en Vigo Flare" width="60%">
 </p>
 
 ## Licencia

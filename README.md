@@ -33,7 +33,7 @@ Everything else is Marcellus.
 - **Write in Galician, Spanish, Portuguese and English**, among other languages with Latin letters.
 
 <p align="center">
-  <img src="images/poster.png" alt="A poster of the Cíes islands set in Vigo Flare" width="60%">
+  <img src="images/poster.png" alt="A poster with the words mar, vento, pedra and lenda in Vigo Flare" width="60%">
 </p>
 
 ## License
