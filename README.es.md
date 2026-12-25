@@ -5,7 +5,7 @@
 <h1 align="center">Vigo Flare</h1>
 
 <p align="center">
-  <strong>Una fuente con la E redonda y acento gallego.</strong>
+  <strong>Una fuente celta moderna.</strong>
 </p>
 
 <p align="center">
